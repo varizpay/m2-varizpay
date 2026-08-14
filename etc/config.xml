@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <payment>
+            <varizpay>
+                <model>Varizpay\Payment\Model\PaymentMethod</model>
+                <active>0</active>
+                <title>VarizPay</title>
+                <description>Pay via VarizPay — your bank transfer is verified automatically.</description>
+                <order_status>pending</order_status>
+                <api_base_url>https://varizpay.com/api</api_base_url>
+                <amount_multiplier>1</amount_multiplier>
+                <sort_order>1</sort_order>
+            </varizpay>
+        </payment>
+    </default>
+</config>

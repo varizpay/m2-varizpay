@@ -1,0 +1,20 @@
+{
+    "varizpay_transaction": {
+        "column": {
+            "entity_id": true,
+            "order_id": true,
+            "transaction_id": true,
+            "token": true,
+            "payable_amount": true,
+            "status": true,
+            "created_at": true,
+            "updated_at": true
+        },
+        "index": {
+            "VARIZPAY_TRANSACTION_ORDER_ID_INDEX": true
+        },
+        "constraint": {
+            "VARIZPAY_TRANSACTION_TRANSACTION_ID_UNIQUE": true
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "name": "varizpay/magento2-payment",
+    "description": "VarizPay payment gateway module for Magento 2.4.x — creates a payment link per order and verifies bank transfer (card-to-card) transactions automatically.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "VarizPay",
+            "homepage": "https://varizpay.com"
+        }
+    ],
+    "require": {
+        "php": "~7.4.0||~8.1.0||~8.2.0",
+        "magento/framework": ">=103.0.0",
+        "magento/module-payment": "*",
+        "magento/module-checkout": "*",
+        "magento/module-sales": "*",
+        "magento/module-config": "*",
+        "magento/module-store": "*",
+        "magento/module-customer": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Varizpay\\Payment\\": ""
+        }
+    }
+}
